@@ -3,6 +3,9 @@
 Before you make ANY edits in any package or folder that you do not own, please contact the owner.
 
 project/build (Tyler)
+
 org.kevin.graphics (Josh)
+
 org.kevin.main (Tyler)
+
 org.kevin.worldbuilder (Tyler)
