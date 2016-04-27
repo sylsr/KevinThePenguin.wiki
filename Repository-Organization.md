@@ -1,14 +1,8 @@
-# Current Organization
+# Package and Folder owners
 
-Update as new folders/packages/projects/files are added. Please follow the format that already exists
-Project. If you need to create a new package in the repo, please make sure it is sufficiently unique.
+Before you make ANY edits in any package or folder that you do not own, please contact the owner.
 
--->src
-
-   --> org.kevin.graphics (Josh)
-
-   --> org.kevin.main (Tyler)
-
-   --> org.kevin.worldbuilder (Tyler)
-
--->build (Tyler)
+project/build (Tyler)
+org.kevin.graphics (Josh)
+org.kevin.main (Tyler)
+org.kevin.worldbuilder (Tyler)
