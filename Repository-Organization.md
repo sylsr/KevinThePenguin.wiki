@@ -4,8 +4,14 @@ Before you make ANY edits in any package or folder that you do not own, please c
 
 project/build (Tyler)
 
+org.kevin.controls (Josh)
+
+org.kevin.db (Tyler)
+
 org.kevin.graphics (Josh)
 
 org.kevin.main (Tyler)
+
+org.kevin.ui (Josh)
 
 org.kevin.worldbuilder (Tyler)
