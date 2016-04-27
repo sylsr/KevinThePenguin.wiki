@@ -4,9 +4,9 @@ Before you make ANY edits in any package or folder that you do not own, please c
 
 project/build (Tyler)
 
-project/img
+project/img (Josh)
 
-org.kevin.controls (Josh)
+org.kevin.controls (Egan)
 
 org.kevin.db (Tyler)
 
