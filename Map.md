@@ -1,0 +1,1 @@
+The Map will be a grid of different land types. The map config file will contain the dimensions of the map measured by how many grid pieced wide and long it is. It will also contain a 2 dimensional array of strings defining which piece of land must be placed on the map grid cell that corresponds with the array's index value.
