@@ -1,0 +1,1 @@
+Cartel Penguin will be a multiplayer top-down action shooter that will have various guns, melee weapons, stats, quests, items, and more.
