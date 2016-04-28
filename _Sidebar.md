@@ -1,6 +1,8 @@
-[Home](https://github.com/sylsr/KevinThePenguin/wiki)
+[**Home**](https://github.com/sylsr/KevinThePenguin/wiki)
 
-[Git Standards](https://github.com/sylsr/KevinThePenguin/wiki/Git-standards)
+[**Git Standards**](https://github.com/sylsr/KevinThePenguin/wiki/Git-standards)
 
-[Repository Organization](https://github.com/sylsr/KevinThePenguin/wiki/Repository-Organization)
+[**Repository Organization**](https://github.com/sylsr/KevinThePenguin/wiki/Repository-Organization)
+
+[**Game Design**](https://github.com/sylsr/KevinThePenguin/wiki/Overview)
 
