@@ -1,1 +1,3 @@
-Cartel Penguin will be a multiplayer top-down action shooter game with various stats, weapons, items, quests, and more.
+[Home](https://github.com/sylsr/KevinThePenguin/wiki)
+[Git Standards](https://github.com/sylsr/KevinThePenguin/wiki/Git-standards)
+[Repository Organization](https://github.com/sylsr/KevinThePenguin/wiki/Repository-Organization)
