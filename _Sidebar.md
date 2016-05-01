@@ -3,6 +3,7 @@
 [**Git Standards**](https://github.com/sylsr/KevinThePenguin/wiki/Git-standards)
 
 [**Repository Organization**](https://github.com/sylsr/KevinThePenguin/wiki/Repository-Organization)
+* [Build](https://github.com/sylsr/KevinThePenguin/wiki/Build)
 
 [**Game Design**](https://github.com/sylsr/KevinThePenguin/wiki/Overview)
 * [Overview](https://github.com/sylsr/KevinThePenguin/wiki/Overview)
