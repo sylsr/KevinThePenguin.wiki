@@ -4,14 +4,14 @@ To do a proper build follow these steps:
 
 1. cd <Base Project Dir>/Project/build/
 
-2. run ./build.sh in one of the following ways
+2. run ./build.sh in one of the following ways:
 
-a) ./build.sh debug //Cleans -> Builds -> and runs in debug mode which will output information to the console.
+*     ./build.sh debug //Cleans -> Builds -> and runs in debug mode which will output information to the console.
 
-b) ./build.sh release //Cleans -> Builds -> and runs in release mode which will output information to log.txt
+*     ./build.sh release //Cleans -> Builds -> and runs in release mode which will output information to log.txt
 
-c) ./build.sh run //runs in debug mode NO BUILD.
+*     ./build.sh run //runs in debug mode NO BUILD.
 
-d) ./build.sh clean //Cleans the working build.
+*     ./build.sh clean //Cleans the working build.
 
 The output from a build will be placed in <Base Project Dir>/Project/build/output/ and will create an executable jar file called app.jar.
